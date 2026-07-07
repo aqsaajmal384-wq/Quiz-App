@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Challenge</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <section id="welcome-screen" class="screen">
+
+        <div class="card">
+
+            <h1>🧠 Quiz Challenge</h1>
+
+            <p class="description">
+                Test your HTML, CSS and JavaScript knowledge.
+            </p>
+
+            <div class="features">
+
+                <div>✅ 10 Multiple Choice Questions</div>
+                <div>📊 Progress Bar</div>
+                <div>🏆 Instant Result</div>
+                <div>📱 Responsive Design</div>
+
+            </div>
+
+            <button id="start-btn">
+                Start Quiz
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Quiz Screen -->
+    <section id="quiz-screen" class="screen hidden">
+
+        <div class="card">
+
+            <!-- Progress -->
+            <div class="progress-info">
+
+                <span id="question-count">
+                    Question 1 of 10
+                </span>
+
+                <span id="score-display">
+                    Score : 0
+                </span>
+
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+
+                <div id="progress"></div>
+
+            </div>
+
+            <!-- Question -->
+            <h2 id="question">
+                Question appears here...
+            </h2>
+
+            <!-- Options -->
+            <div class="options">
+
+                <label class="option">
+                    <input type="radio" name="answer" value="a">
+                    <span id="a_text"></span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="answer" value="b">
+                    <span id="b_text"></span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="answer" value="c">
+                    <span id="c_text"></span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="answer" value="d">
+                    <span id="d_text"></span>
+                </label>
+
+            </div>
+
+            <!-- Feedback -->
+            <div id="feedback"></div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button id="submit-btn">
+                    Submit Answer
+                </button>
+
+                <button id="next-btn" class="hidden">
+                    Next Question →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Result Screen -->
+    <section id="result-screen" class="screen hidden">
+
+        <div class="card">
+
+            <h1>🎉 Quiz Completed!</h1>
+
+            <h2 id="final-score">
+                Score : 0 / 10
+            </h2>
+
+            <h3 id="percentage">
+                0%
+            </h3>
+
+            <p id="performance">
+                Great Job!
+            </p>
+
+            <button onclick="location.reload()">
+                Restart Quiz
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Questions -->
+    <script src="questions.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
